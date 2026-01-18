@@ -1,5 +1,5 @@
 import React from "react";
-import AboutImage from "../assets/aboutme-image.png";
+import AboutImage from "../assets/gopal-about.jpg";
 
 const About = () => {
   return (
@@ -24,7 +24,7 @@ const About = () => {
                 <div className="grow bg-gray-800 rounded-full h-2.5">
                   <div
                     className="bg-gradient-to-r from-green-400 to-blue-500 h-2.5 rounded-full 
-                    transform transition-transform duration-300 hover:scale-105 w-10/12"
+                    transform transition-transform duration-300 hover:scale-105 w-8/12"
                   ></div>
                 </div>
               </div>
@@ -35,7 +35,7 @@ const About = () => {
                 <div className="grow bg-gray-800 rounded-full h-2.5">
                   <div
                     className="bg-gradient-to-r from-green-400 to-blue-500 h-2.5 rounded-full 
-                    transform transition-transform duration-300 hover:scale-105 w-8/12"
+                    transform transition-transform duration-300 hover:scale-105 w-9/12"
                   ></div>
                 </div>
               </div>
@@ -46,7 +46,7 @@ const About = () => {
                 <div className="grow bg-gray-800 rounded-full h-2.5">
                   <div
                     className="bg-gradient-to-r from-green-400 to-blue-500 h-2.5 rounded-full 
-                    transform transition-transform duration-300 hover:scale-105 w-9/12"
+                    transform transition-transform duration-300 hover:scale-105 w-8/12"
                   ></div>
                 </div>
               </div>
@@ -68,7 +68,7 @@ const About = () => {
                 <div className="grow bg-gray-800 rounded-full h-2.5">
                   <div
                     className="bg-gradient-to-r from-green-400 to-blue-500 h-2.5 rounded-full 
-                    transform transition-transform duration-300 hover:scale-105 w-8/12"
+                    transform transition-transform duration-300 hover:scale-105 w-7/12"
                   ></div>
                 </div>
               </div>

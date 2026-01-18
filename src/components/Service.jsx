@@ -13,23 +13,23 @@ const services = [
   },
   {
     id: 3,
-    title: "Backend Development",
-    description: "Developing robust server-side logic and databases.",
+    title: "Backend Development  (In Progress)",
+    description: "Developing APIs and server-side logic with Node.js and database.",
   },
   {
     id: 4,
     title: "Full-Stack Development",
     description: "Combining both frontend and backend development skills.",
   },
-  {
+  /*{
     id: 5,
     title: "Content Writing",
     description: "Writing content for your business and companies.",
-  },
+  },*/
   {
-    id: 6,
-    title: "Digital Marketing",
-    description: "Promote your business with our digital marketing team.",
+    id: 5,
+    title: "Deployment & Hosting",
+    description: "Deployiong projects using Netlify/Vercel with basic optimization.",
   },
 ];
 const Service = () => {
